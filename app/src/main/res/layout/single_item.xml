@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="id" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_name_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="name" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_username_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="username" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_email_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="email" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_street_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="street" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_suit_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="suit" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_city_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="city" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_zipcode_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="zipcode" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_lat_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="lat" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_lang_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="lang" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_phone_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="phone" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_website_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="website" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_company_name_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="company_name" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_catchPhrase_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="catchPhrase" />
+
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:id="@+id/single_bs_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="bs" />
+</LinearLayout>
